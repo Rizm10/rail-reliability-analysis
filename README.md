@@ -2,7 +2,7 @@
 
 Which issues repeatedly appeared on severely disrupted railway days in Great Britain in July–September 2026?
 
-![Infographic showing severe disruption by month and issue mention](rail-reliability.png)
+![Infographic showing severe disruption by month and issue mention](rail-reliability.svg)
 
 ## Results
 
@@ -39,4 +39,4 @@ This validates the extract and reproduces the counts, month totals and highest o
 
 - `rail-disrupted-days.csv`: transcribed extract and coding
 - `analyse.py`: reproducible summary and checks
-- `rail-reliability.png`: public infographic
+- `rail-reliability.svg`: public infographic
